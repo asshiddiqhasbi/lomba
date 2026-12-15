@@ -1,0 +1,19 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset & Submission (download dari Kaggle di tiap device)
+**/data/
+*.csv
+
+# File PDF besar (sudah ada versi .md di repo)
+*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
